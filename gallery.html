@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المعرض | معرض فن</title>
+  <meta name="description" content="تصفح أعمال معرض فن الرقمية حسب المجموعة: تجريدي، مناظر طبيعية، هندسي.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=El+Messiri:wght@500;600;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">تخطَّ إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="معرض فن - الرئيسية">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">فن</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">القائمة</button>
+      <nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="gallery.html" aria-current="page">المعرض</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="page-head">
+      <div class="container">
+        <h1>المعرض</h1>
+        <p>تسعة أعمال رقمية. اختر مجموعة، ثم اضغط على أي لوحة لتراها بحجم أكبر مع تفاصيلها.</p>
+      </div>
+    </div>
+
+    <section class="gallery-section" aria-label="أعمال المعرض">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="تصفية حسب المجموعة">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">الكل</button>
+            <button class="filter" type="button" data-filter="abstract" aria-pressed="false">تجريدي</button>
+            <button class="filter" type="button" data-filter="landscape" aria-pressed="false">مناظر طبيعية</button>
+            <button class="filter" type="button" data-filter="geometric" aria-pressed="false">هندسي</button>
+          </div>
+          <p class="count" id="count" role="status">9 أعمال</p>
+        </div>
+        <ul class="wall" id="wall">
+        <li class="work" data-category="abstract" data-art="1" data-ratio="45" data-title="سديم الفجر" data-artist="ليان خليل" data-year="2025" data-desc="لون رقمي يتدفق من العتمة إلى الضوء، رسمته الفنانة على مدى ثلاثة أسابيع بطبقات شفافة." data-size="60 × 75 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة سديم الفجر">
+            <span class="frame thin"><span class="mat"><span class="art art-1 ratio-45" role="img" aria-label="لوحة سديم الفجر"></span></span></span>
+            <span class="caption"><strong>سديم الفجر</strong><span>ليان خليل، 2025</span><span class="work-tag">تجريدي</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="abstract" data-art="2" data-ratio="11" data-title="رقصة الألوان" data-artist="سامر عوض" data-year="2024" data-desc="دوران لوني يبدأ من نقطة واحدة ويتسع حتى يملأ اللوحة بحركة هادئة." data-size="70 × 70 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة رقصة الألوان">
+            <span class="frame thin"><span class="mat"><span class="art art-2 ratio-11" role="img" aria-label="لوحة رقصة الألوان"></span></span></span>
+            <span class="caption"><strong>رقصة الألوان</strong><span>سامر عوض، 2024</span><span class="work-tag">تجريدي</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="abstract" data-art="3" data-ratio="34" data-title="حلم بنفسجي" data-artist="ريم نصّار" data-year="2026" data-desc="كرتان من الضوء تطفوان فوق خلفية بنفسجية، تذكّران بآخر لحظات الليل." data-size="45 × 60 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة حلم بنفسجي">
+            <span class="frame thin"><span class="mat"><span class="art art-3 ratio-34" role="img" aria-label="لوحة حلم بنفسجي"></span></span></span>
+            <span class="caption"><strong>حلم بنفسجي</strong><span>ريم نصّار، 2026</span><span class="work-tag">تجريدي</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="landscape" data-art="4" data-ratio="11" data-title="غروب الصحراء" data-artist="كريم الصايغ" data-year="2025" data-desc="شمس كبيرة تغيب خلف كثبان رملية داكنة، بألوان الغروب في الصحراء." data-size="70 × 70 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة غروب الصحراء">
+            <span class="frame thin"><span class="mat"><span class="art art-4 ratio-11" role="img" aria-label="لوحة غروب الصحراء"></span></span></span>
+            <span class="caption"><strong>غروب الصحراء</strong><span>كريم الصايغ، 2025</span><span class="work-tag">مناظر طبيعية</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="landscape" data-art="5" data-ratio="45" data-title="جبال الضباب" data-artist="ليان خليل" data-year="2024" data-desc="سلاسل جبلية متراكبة يغطيها ضباب بارد، وقمر صغير في أعلى اللوحة." data-size="60 × 75 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة جبال الضباب">
+            <span class="frame thin"><span class="mat"><span class="art art-5 ratio-45" role="img" aria-label="لوحة جبال الضباب"></span></span></span>
+            <span class="caption"><strong>جبال الضباب</strong><span>ليان خليل، 2024</span><span class="work-tag">مناظر طبيعية</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="landscape" data-art="6" data-ratio="34" data-title="ليل الواحة" data-artist="هديل منصور" data-year="2026" data-desc="سماء مرصعة بالنجوم فوق واحة ساكنة تنعكس على مائها أضواء القمر." data-size="45 × 60 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة ليل الواحة">
+            <span class="frame thin"><span class="mat"><span class="art art-6 ratio-34" role="img" aria-label="لوحة ليل الواحة"></span></span></span>
+            <span class="caption"><strong>ليل الواحة</strong><span>هديل منصور، 2026</span><span class="work-tag">مناظر طبيعية</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="geometric" data-art="7" data-ratio="11" data-title="فسيفساء الذهب" data-artist="سامر عوض" data-year="2025" data-desc="نمط متكرر بالذهبي والعنابي مستوحى من الزخارف الإسلامية القديمة." data-size="70 × 70 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة فسيفساء الذهب">
+            <span class="frame thin"><span class="mat"><span class="art art-7 ratio-11" role="img" aria-label="لوحة فسيفساء الذهب"></span></span></span>
+            <span class="caption"><strong>فسيفساء الذهب</strong><span>سامر عوض، 2025</span><span class="work-tag">هندسي</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="geometric" data-art="8" data-ratio="45" data-title="دوائر الزمن" data-artist="هديل منصور" data-year="2024" data-desc="حلقات متتالية حول نقطة مضيئة، كأنها أصداء الزمن تتباعد عن لحظة واحدة." data-size="60 × 75 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة دوائر الزمن">
+            <span class="frame thin"><span class="mat"><span class="art art-8 ratio-45" role="img" aria-label="لوحة دوائر الزمن"></span></span></span>
+            <span class="caption"><strong>دوائر الزمن</strong><span>هديل منصور، 2024</span><span class="work-tag">هندسي</span></span>
+          </button>
+        </li>
+        <li class="work" data-category="geometric" data-art="9" data-ratio="34" data-title="نسيج الضوء" data-artist="ريم نصّار" data-year="2026" data-desc="خيوط ذهبية وبنفسجية تتقاطع على خلفية داكنة لتشكّل نسيجاً من الضوء." data-size="45 × 60 سم">
+          <button class="work-open" type="button" aria-label="افتح لوحة نسيج الضوء">
+            <span class="frame thin"><span class="mat"><span class="art art-9 ratio-34" role="img" aria-label="لوحة نسيج الضوء"></span></span></span>
+            <span class="caption"><strong>نسيج الضوء</strong><span>ريم نصّار، 2026</span><span class="work-tag">هندسي</span></span>
+          </button>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <dialog class="viewer" id="viewer" aria-labelledby="v-title">
+      <button class="viewer-close" type="button" data-viewer="close">إغلاق</button>
+      <div class="viewer-body">
+        <div class="viewer-art" id="v-art"></div>
+        <div>
+          <p class="v-cat" id="v-cat"></p>
+          <h2 id="v-title"></h2>
+          <p class="v-meta" id="v-meta"></p>
+          <p id="v-desc"></p>
+          <dl class="specs"><div><dt>المقاس</dt><dd id="v-size"></dd></div><div><dt>الصيغة</dt><dd>نسخة مطبوعة محدودة</dd></div></dl>
+          <div class="viewer-actions">
+            <a class="btn btn-solid" id="v-ask" href="contact.html">اسأل عن هذا العمل</a>
+            <button class="btn btn-line" type="button" data-viewer="prev">السابقة</button>
+            <button class="btn btn-line" type="button" data-viewer="next">التالية</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section>
+          <p class="footer-brand">فن</p>
+          <p>معرض رقمي يعرض أعمال فنانين عرب بإضاءة هادئة وتفاصيل كاملة عن كل لوحة.</p>
+        </section>
+        <nav aria-label="روابط التذييل">
+          <h2>الصفحات</h2>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="gallery.html">المعرض</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2>تواصل</h2>
+          <ul>
+            <li><a href="mailto:Shaheed88331@gmail.com">hello@fan.art</a></li>
+            <li>غزة، فلسطين</li>
+          </ul>
+        </section>
+      </div>
+      <p class="legal">© 2026 معرض فن. جميع الحقوق محفوظة. | شهد حيدر حماد يوسف - جامعة الأقصى - تصميم وإدارة مواقع الإنترنت 1</p>
+    </div>
+  </footer>
+</body>
+</html>

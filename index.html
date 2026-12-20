@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض فن | فنون رقمية</title>
+  <meta name="description" content="معرض فن: لوحات رقمية لفنانين عرب تُعرض بإضاءة المتاحف.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=El+Messiri:wght@500;600;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">تخطَّ إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="معرض فن - الرئيسية">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">فن</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">القائمة</button>
+      <nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+          <li><a href="gallery.html">المعرض</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">لوحات رقمية تُعرض بإضاءة المتاحف</h1>
+          <p class="lead">تسعة أعمال لأربعة فنانين، في ثلاث مجموعات. اقترب من كل لوحة، واقرأ قصتها، واسأل عن النسخة التي تعجبك.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="gallery.html">ادخل المعرض</a>
+            <a class="btn btn-line" href="contact.html">اسأل عن عمل</a>
+          </div>
+        </div>
+        <div class="hero-art" data-slider>
+          <div class="stage">
+          <figure class="slide is-active">
+            <span class="frame"><span class="mat"><span class="art art-1 ratio-45" role="img" aria-label="لوحة سديم الفجر"></span></span></span>
+            <figcaption class="plaque"><strong>سديم الفجر</strong><span>ليان خليل، 2025</span></figcaption>
+          </figure>
+          <figure class="slide">
+            <span class="frame"><span class="mat"><span class="art art-4 ratio-11" role="img" aria-label="لوحة غروب الصحراء"></span></span></span>
+            <figcaption class="plaque"><strong>غروب الصحراء</strong><span>كريم الصايغ، 2025</span></figcaption>
+          </figure>
+          <figure class="slide">
+            <span class="frame"><span class="mat"><span class="art art-7 ratio-11" role="img" aria-label="لوحة فسيفساء الذهب"></span></span></span>
+            <figcaption class="plaque"><strong>فسيفساء الذهب</strong><span>سامر عوض، 2025</span></figcaption>
+          </figure>
+          <figure class="slide">
+            <span class="frame"><span class="mat"><span class="art art-5 ratio-45" role="img" aria-label="لوحة جبال الضباب"></span></span></span>
+            <figcaption class="plaque"><strong>جبال الضباب</strong><span>ليان خليل، 2024</span></figcaption>
+          </figure>
+          </div>
+          <div class="pager"><button class="bar is-active" type="button" aria-label="اعرض اللوحة 1"></button><button class="bar" type="button" aria-label="اعرض اللوحة 2"></button><button class="bar" type="button" aria-label="اعرض اللوحة 3"></button><button class="bar" type="button" aria-label="اعرض اللوحة 4"></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="now-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="now-title">معروض الآن</h2>
+          <a class="text-link" href="gallery.html">كل الأعمال</a>
+        </div>
+        <div class="hung">
+        <a class="hung-item" href="gallery.html?filter=abstract">
+          <span class="frame"><span class="mat"><span class="art art-2 ratio-11" role="img" aria-label="لوحة رقصة الألوان"></span></span></span>
+          <span class="caption"><strong>رقصة الألوان</strong><span>سامر عوض، 2024</span></span>
+        </a>
+        <a class="hung-item" href="gallery.html?filter=landscape">
+          <span class="frame"><span class="mat"><span class="art art-5 ratio-45" role="img" aria-label="لوحة جبال الضباب"></span></span></span>
+          <span class="caption"><strong>جبال الضباب</strong><span>ليان خليل، 2024</span></span>
+        </a>
+        <a class="hung-item" href="gallery.html?filter=geometric">
+          <span class="frame"><span class="mat"><span class="art art-8 ratio-45" role="img" aria-label="لوحة دوائر الزمن"></span></span></span>
+          <span class="caption"><strong>دوائر الزمن</strong><span>هديل منصور، 2024</span></span>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="col-title">
+      <div class="container">
+        <div class="section-head"><h2 id="col-title">المجموعات</h2></div>
+        <ul class="collections">
+          <li><a href="gallery.html?filter=abstract"><span class="frame tiny"><span class="mat"><span class="art art-1 ratio-45" role="img" aria-label="لوحة سديم الفجر"></span></span></span><span><h3>تجريدي</h3><p>ألوان وحركة بلا شكل محدد.</p></span><span class="col-count">3 أعمال</span></a></li>
+          <li><a href="gallery.html?filter=landscape"><span class="frame tiny"><span class="mat"><span class="art art-4 ratio-11" role="img" aria-label="لوحة غروب الصحراء"></span></span></span><span><h3>مناظر طبيعية</h3><p>صحراء وجبال وواحات من خيال الفنانين.</p></span><span class="col-count">3 أعمال</span></a></li>
+          <li><a href="gallery.html?filter=geometric"><span class="frame tiny"><span class="mat"><span class="art art-7 ratio-11" role="img" aria-label="لوحة فسيفساء الذهب"></span></span></span><span><h3>هندسي</h3><p>أنماط وزخارف تتكرر بإيقاع محسوب.</p></span><span class="col-count">3 أعمال</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="news-title">
+      <div class="container band-grid">
+        <div>
+          <h2 id="news-title">اعرف أول بكل عمل جديد</h2>
+          <p>نرسل لك رسالة قصيرة عند إضافة لوحة إلى المعرض.</p>
+        </div>
+        <form class="inline-form" data-validate novalidate data-success="تم الاشتراك. سنراسلك عند وصول أول عمل جديد.">
+          <div class="field">
+            <label class="sr-only" for="news-email">البريد الإلكتروني</label>
+            <input id="news-email" name="email" type="email" placeholder="بريدك الإلكتروني" required autocomplete="email">
+            <span class="field-error" aria-live="polite"></span>
+          </div>
+          <button class="btn btn-solid" type="submit">اشترك</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section>
+          <p class="footer-brand">فن</p>
+          <p>معرض رقمي يعرض أعمال فنانين عرب بإضاءة هادئة وتفاصيل كاملة عن كل لوحة.</p>
+        </section>
+        <nav aria-label="روابط التذييل">
+          <h2>الصفحات</h2>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="gallery.html">المعرض</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2>تواصل</h2>
+          <ul>
+            <li><a href="mailto:Shaheed88331@gmail.com">hello@fan.art</a></li>
+            <li>غزة، فلسطين</li>
+          </ul>
+        </section>
+      </div>
+      <p class="legal">© 2026 معرض فن. جميع الحقوق محفوظة. | شهد حيدر حماد يوسف - جامعة الأقصى - تصميم وإدارة مواقع الإنترنت 1</p>
+    </div>
+  </footer>
+</body>
+</html>
